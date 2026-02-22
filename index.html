@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>No Social - Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy Policy for No Social - One Tap Blocker Chrome extension."
+    />
+    <style>
+      :root {
+        --bg: #eef4ff;
+        --panel: #ffffff;
+        --text: #1f2f45;
+        --muted: #5b7698;
+        --border: rgba(71, 112, 164, 0.22);
+        --link: #1f5fd6;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 15% 0%, rgba(101, 177, 255, 0.12), transparent 38%),
+          radial-gradient(circle at 100% 0%, rgba(79, 134, 255, 0.08), transparent 45%),
+          var(--bg);
+      }
+      .wrap {
+        width: min(920px, 94vw);
+        margin: 36px auto;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 22px;
+        box-shadow: 0 16px 32px rgba(23, 42, 68, 0.08);
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(24px, 3vw, 34px);
+        line-height: 1.15;
+      }
+      .sub {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      h2 {
+        margin: 22px 0 8px;
+        font-size: 18px;
+      }
+      p, li {
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      ul { margin: 8px 0 0; padding-left: 18px; }
+      code {
+        background: #f1f6ff;
+        border: 1px solid #dde8fb;
+        border-radius: 6px;
+        padding: 1px 5px;
+      }
+      a { color: var(--link); }
+      .footer {
+        margin-top: 24px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>No Social - One Tap Blocker Privacy Policy</h1>
+      <p class="sub">Last updated: February 22, 2026</p>
+
+      <h2>Summary</h2>
+      <p>
+        No Social is designed to work primarily on the user's device. The extension blocks
+        access to selected domains, runs focus lock sessions, and stores settings and usage
+        metrics locally in Chrome storage.
+      </p>
+
+      <h2>What Data Is Stored (Locally on Device)</h2>
+      <ul>
+        <li>Blocked site/domain list</li>
+        <li>Lock duration and redirect URL settings</li>
+        <li>Interface language preference</li>
+        <li>Password hash (hashed version of the password, not plain text)</li>
+        <li>Focus stats (points, active minutes, completed sessions)</li>
+        <li>Trigger analytics (blocked access attempts, trigger choices, timestamps)</li>
+        <li>Mood check-in records after sessions</li>
+        <li>Temporary bypass windows (short emergency access timing)</li>
+        <li>UI helper flags (for example, onboarding seen)</li>
+      </ul>
+
+      <h2>What Is Not Collected by Default</h2>
+      <ul>
+        <li>No account signup is required</li>
+        <li>No browsing history is uploaded to a remote server by default</li>
+        <li>No personal content from websites is read or stored</li>
+        <li>No keystroke logging</li>
+        <li>No analytics SDK or third-party telemetry is included by default</li>
+      </ul>
+
+      <h2>Network Requests the Extension May Make</h2>
+      <p>The extension may request external resources for user-facing features:</p>
+      <ul>
+        <li>Unsplash pages/images for background wallpapers</li>
+        <li>Favicon providers (such as Google S2 and fallback icon sources) to display site icons</li>
+      </ul>
+      <p>
+        These requests are used to render visuals and icons. They are not intended to create a
+        user identity profile.
+      </p>
+
+      <h2>Optional / Future Features</h2>
+      <p>
+        If a future version adds cloud sync, leaderboards, or shared profiles, the UI will
+        clearly explain what is synced and request explicit opt-in consent.
+      </p>
+
+      <h2>Export / Import / Reset</h2>
+      <p>The extension may provide tools to:</p>
+      <ul>
+        <li>Export local settings and analytics as JSON</li>
+        <li>Import a previous backup JSON file</li>
+        <li>Reset selected data groups (stats / analytics / all)</li>
+      </ul>
+
+      <h2>Security Notes</h2>
+      <ul>
+        <li>Passwords are stored as hashes (not plain text) in the extension storage flow</li>
+        <li>Blocking logic runs client-side in the extension background service worker</li>
+        <li>
+          Removing the extension from Chrome generally removes extension-local data, unless
+          preserved by profile sync or external backup mechanisms
+        </li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy or support questions:
+        <a href="mailto:me@sercansolmaz.com">me@sercansolmaz.com</a>
+      </p>    </main>
+  </body>
+  </html>
