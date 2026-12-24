@@ -140,10 +140,39 @@
         </li>
       </ul>
 
+      <h2>Visits to this policy page</h2>
+      <p>
+        This web page uses a cookie-free visit counter hosted on Cloudflare.
+        It records aggregate page loads, country and device category. A daily estimate uses
+        the IP address and browser family transiently without storing raw addresses or individual profiles.
+        Global Privacy Control and Do Not Track are respected. This measurement applies only
+        to this page and does not run inside the extension.
+        <a href="https://pages-pulse.sercansolmaz.workers.dev/privacy" rel="noreferrer">Measurement details</a>
+      </p>
+
       <h2>Contact</h2>
       <p>
         For privacy or support questions:
         <a href="mailto:me@sercansolmaz.com">me@sercansolmaz.com</a>
       </p>    </main>
-  </body>
-  </html>
+  <script>
+(() => {
+  if (location.origin !== 'https://sercansolmaz.github.io' ||
+      !location.pathname.startsWith('/NoSocial-Privacy/') ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
+      window.doNotTrack === '1' || navigator.onLine === false) return;
+  const count = () => {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', count);
+    fetch('https://pages-pulse.sercansolmaz.workers.dev/v/NoSocial-Privacy', {
+      method: 'POST', mode: 'cors', credentials: 'omit',
+      referrerPolicy: 'no-referrer', redirect: 'error', keepalive: true
+    }).catch(() => {});
+  };
+  document.addEventListener('visibilitychange', count);
+  count();
+})();
+</script>
+</body>
+
+</html>
